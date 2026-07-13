@@ -1,0 +1,14 @@
+{
+    "name": "oenduranceng",
+    "version-string": "1.0.0",
+    "description": "OEndurance NG — native OStim stamina endurance",
+    "license": "MIT",
+    "dependencies": [
+        "spdlog"
+    ],
+    "features": {
+        "mo2-install": {
+            "description": "OEndurance NG"
+        }
+    }
+}

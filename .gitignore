@@ -1,0 +1,12 @@
+build/
+Build/
+out/
+*.user
+*.suo
+.vs/
+CMakeUserPresets.json
+*.dll
+*.pdb
+*.exp
+*.lib
+OEnduranceNG_src.cpp
